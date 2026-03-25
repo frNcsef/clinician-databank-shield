@@ -1,0 +1,23 @@
+[project]
+name = "clinician-databank-shield"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/clinician-databank-shield/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.clinician-databank-shield]
+path = "contracts/clinician-databank-shield.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
